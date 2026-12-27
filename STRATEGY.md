@@ -47,3 +47,5 @@ cat out/entry.txt
 
 With no `MAKEFUN_OUTPUT_DIR` set, the program writes to `/output/entry.txt`,
 as the grader expects. Output is deterministic: the same line on every run.
+
+Validated locally before submission.
